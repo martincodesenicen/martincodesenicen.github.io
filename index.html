@@ -1,261 +1,306 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" id="top">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <meta name="color-scheme" content="light dark">
     <title>Martín Senicen | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- Google Fonts con más personalidad: Plus Jakarta Sans para títulos y Geist/Inter para texto -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Saltar al contenido principal</a>
 
-<header>
-    <div class="container nav">
-        <div class="logo">M<span>S</span></div>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="logo" aria-label="Martín Senicen, ir al inicio">
+                <span class="logo-mark">MS</span>
+                <span class="logo-name">Martín Senicen</span>
+            </a>
 
-        <nav>
-            <a href="#about">Sobre mí</a>
-            <a href="#resume">Resumen</a>
-            <a href="#projects">Proyectos</a>
-            <a href="#contact">Contacto</a>
-            <a href="assets/Martin-Senicen-CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
-        </nav>
-    </div>
-</header>
-
-<section class="hero container">
-    <div class="avatar-wrapper">
-        <img src="assets/profile.jpg" loading="lazy" alt="Martín Senicen" class="avatar">
-    </div>
-
-    <h1>Hola, soy <span>Martín Senicen</span></h1>
-
-    <p class="subtitle">
-        Estudiante de Ingeniería en Informática y Desarrollador Full Stack Junior. 
-        Especializado en la construcción de APIs REST robustas con .NET y aplicaciones web dinámicas con Angular.
-    </p>
-
-    <div class="hero-buttons">
-        <a href="assets/Martin-Senicen-CV.pdf" class="btn-primary" target="_blank" rel="noopener noreferrer">
-            <i data-lucide="file-text"></i> Descargar CV
-        </a>
-        <a href="#projects" class="btn-secondary">
-            Ver proyectos
-        </a>
-    </div>
-</section>
-
-<section id="about" class="container section">
-    <h2>Sobre mí</h2>
-
-    <div class="about-grid">
-        <div class="about-text">
-            <p>
-                Como <strong>estudiante de informática</strong>, combino la base teórica de la carrera con la práctica constante del desarrollo de software. Mi enfoque principal está en el ecosistema de <strong>.NET + C#</strong> para el diseño de lógica de negocio y en <strong>Angular</strong> para la construcción de aplicaciones, aunque me mantengo en constante aprendizaje.
-            </p>
-            <p>
-                Me entusiasma involucrarme en el ciclo completo de una aplicación: desde el diseño y la base de datos hasta el despliegue. Actualmente continúo fortaleciendo mis conocimientos mediante proyectos personales mientras busco una oportunidad para iniciar mi carrera profesional.
-            </p>
+            <nav class="site-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#about">Sobre mí</a></li>
+                    <li><a href="#resume">Resumen</a></li>
+                    <li><a href="#projects">Proyectos</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                    <li><a href="assets/Martin-Senicen-CV.pdf" target="_blank" rel="noopener noreferrer">CV</a></li>
+                </ul>
+            </nav>
         </div>
+    </header>
 
-        <aside class="about-side">
-            <div class="about-box">
-                <h3><i data-lucide="code-2"></i>Stack</h3>
-                <div class="pill-container">
-                    <span>C#</span>
-                    <span>.NET</span>
-                    <span>Angular</span>
-                    <span>PostgreSQL</span>
-                    <span>Docker</span>
-                </div>
-            </div>
+    <main id="main">
+        <section class="hero container" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h1 id="hero-title">Hola, soy Martín Senicen</h1>
 
-            <div class="about-box">
-                <h3><i data-lucide="compass"></i> Me interesa</h3>
-                <div class="pill-container">
-                    <span>Resolución de problemas</span>
-                    <span>Backend</span>
-                    <span>APIs REST</span>
-                    <span>Aprendizaje continuo</span>
-                </div>
-            </div>
-        </aside>
-    </div>
-</section>
-
-<section id="resume" class="container section">
-    <h2>Resumen</h2>
-
-    <div class="resume-grid">
-        <div class="resume-block">
-            <h3><i data-lucide="graduation-cap"></i> Educación</h3>
-            <p class="resume-title">Ingeniería en Informática</p>
-            <p>Universidad Gastón Dachary</p>
-            <p class="resume-date">4.º año · En curso</p>
-        </div>
-
-        <div class="resume-block">
-            <h3><i data-lucide="cpu"></i> Tecnologías</h3>
-            <div class="tags">
-                <span>C#</span>
-                <span>.NET</span>
-                <span>ASP.NET Core</span>
-                <span>JavaScript</span>
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>Angular</span>
-                <span>Entity Framework Core</span>
-                <span>PostgreSQL</span>
-                <span>SQL Server</span>
-                <span>Docker</span>
-                <span>JWT</span>
-                <span>Git</span>
-                <span>Clean Architecture</span>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="projects" class="container section">
-    <h2>Proyectos destacados</h2>
-
-    <div class="projects">
-        <article class="project-card">
-            <div class="slider">
-                <button class="prev" aria-label="Anterior slide">&#10094;</button>
-                <div class="slides">
-                    <img src="assets/project2.jpg" loading="lazy" alt="Portada de Doc Converter">
-                    <img src="assets/project2-1.jpg" loading="lazy" alt="Captura 1 de la aplicación">
-                    <img src="assets/project2-2.jpg" loading="lazy" alt="Captura 2 de la aplicación">
-                </div>
-                <button class="next" aria-label="Siguiente slide">&#10095;</button>
-            </div>
-        
-            <div class="project-content">
-                <h3>DocConverter</h3>
-                <p>
-                    Aplicación Full Stack para la conversión y procesamiento de documentos. Implementa autenticación JWT y procesamiento asíncrono mediante Background Services nativos para optimizar tiempos de respuesta.
+                <p class="hero-lead">
+                    Estudiante de Ingeniería en Informática y Desarrollador Full Stack Junior.
+                    Construyo APIs REST con .NET y aplicaciones web con Angular.
                 </p>
-                <p>
-                    Arquitectura desacoplada con la API desplegada en Render (PostgreSQL en Neon) y el cliente en Netlify.
-                </p>
-                
-                <div class="tags">
-                    <span>C#</span>
-                    <span>.NET 10</span>
-                    <span>Angular 21</span>
-                    <span>PostgreSQL</span>
-                    <span>Docker</span>
-                </div>
-        
-                <div class="links">
-                    <a class="project-link github-link" href="https://github.com/martincodesenicen/DocConverter" target="_blank" rel="noopener noreferrer">
-                        <i data-lucide="github"></i> Repository
+
+                <div class="hero-actions">
+                    <a href="assets/Martin-Senicen-CV.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                        <i data-lucide="file-text" aria-hidden="true"></i>
+                        <span>Descargar CV</span>
                     </a>
-                    <a class="project-link demo-link" href="https://docconverter-mcs.netlify.app/" target="_blank" rel="noopener noreferrer">
-                        <i data-lucide="external-link"></i> Live Demo
-                    </a>
-                    <a class="project-link api-link" href="https://docconverter-ke8q.onrender.com/swagger/index.html" target="_blank" rel="noopener noreferrer">
-                        <i data-lucide="file-code"></i> Swagger API
+                    <a href="#projects" class="btn btn-secondary">
+                        <span>Ver proyectos</span>
                     </a>
                 </div>
             </div>
-        </article>
 
-        <article class="project-card">
-            <div class="slider">
-                <button class="prev" aria-label="Anterior slide">&#10094;</button>
-                <div class="slides">
-                    <img src="assets/project1.jpg" loading="lazy" alt="Portada de Hotel Reservation API">
-                    <img src="assets/project1-1.jpg" loading="lazy" alt="Captura de la API">
+            <div class="hero-media media-frame" data-media-state="loading">
+                <img
+                    src="assets/profile.jpg"
+                    loading="lazy"
+                    alt="Retrato de Martín Senicen"
+                    class="avatar"
+                    width="220"
+                    height="220"
+                >
+            </div>
+        </section>
+
+        <section id="about" class="section container" aria-labelledby="about-title">
+            <div class="section-header">
+                <h2 id="about-title">Sobre mí</h2>
+            </div>
+
+            <div class="about-layout">
+                <div class="about-text">
+                    <p>
+                        Como <strong>estudiante de informática</strong>, combino la base teórica de la carrera con la práctica constante del desarrollo de software. Mi enfoque principal está en <strong>.NET + C#</strong> para lógica de negocio y en <strong>Angular</strong> para interfaces web.
+                    </p>
+                    <p>
+                        Me interesa participar en el ciclo completo de una aplicación, desde el diseño y la base de datos hasta el despliegue. Continúo fortaleciendo mis conocimientos mediante proyectos personales mientras busco una oportunidad para iniciar mi carrera profesional.
+                    </p>
                 </div>
-                <button class="next" aria-label="Siguiente slide">&#10095;</button>
+
+                <aside class="about-aside" aria-label="Resumen de enfoque técnico">
+                    <div class="aside-group">
+                        <h3>Stack principal</h3>
+                        <ul class="meta-list" role="list">
+                            <li>C#</li>
+                            <li>.NET</li>
+                            <li>Angular</li>
+                            <li>PostgreSQL</li>
+                            <li>Docker</li>
+                        </ul>
+                    </div>
+
+                    <div class="aside-group">
+                        <h3>Intereses</h3>
+                        <ul class="meta-list meta-list-plain" role="list">
+                            <li>Resolución de problemas</li>
+                            <li>Backend</li>
+                            <li>APIs REST</li>
+                            <li>Aprendizaje continuo</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="resume" class="section container" aria-labelledby="resume-title">
+            <div class="section-header">
+                <h2 id="resume-title">Resumen</h2>
             </div>
 
-            <div class="project-content">
-                <h3>Hotel Reservation API</h3>
-                <p>
-                    API REST empresarial diseñada bajo los principios de Clean Architecture para la administración integral de plazas hoteleras, gestión de inventario de habitaciones y flujos de reserva.
-                </p>
-                <p>
-                    Incorpora seguridad basada en roles (RBAC) vía JWT, validación de colisiones de fechas y abstracción de datos con Entity Framework Core.
-                </p>
-
-                <div class="tags">
-                    <span>C#</span>
-                    <span>.NET 10</span>
-                    <span>EF Core</span>
-                    <span>Clean Architecture</span>
-                    <span>JWT</span>
+            <div class="resume-layout">
+                <div class="resume-column">
+                    <h3>Educación</h3>
+                    <div class="resume-entry">
+                        <p class="resume-title">Ingeniería en Informática</p>
+                        <p class="resume-institution">Universidad Gastón Dachary</p>
+                        <p class="resume-date">4.º año (en curso)</p>
+                    </div>
                 </div>
 
-                <div class="links">
-                    <a class="project-link github-link" href="https://github.com/martincodesenicen/HotelReservation" target="_blank" rel="noopener noreferrer">
-                        <i data-lucide="github"></i> Repository
-                    </a>
+                <div class="resume-column">
+                    <h3>Tecnologías</h3>
+                    <ul class="tag-list" role="list">
+                        <li>C#</li>
+                        <li>.NET</li>
+                        <li>ASP.NET Core</li>
+                        <li>JavaScript</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Angular</li>
+                        <li>Entity Framework Core</li>
+                        <li>PostgreSQL</li>
+                        <li>SQL Server</li>
+                        <li>Docker</li>
+                        <li>JWT</li>
+                        <li>Git</li>
+                        <li>Clean Architecture</li>
+                    </ul>
                 </div>
             </div>
-        </article>
-    </div>
-</section>
+        </section>
 
-<section id="contact" class="container section">
-    <h2>Hablemos</h2>
-    <p class="contact-subtitle">Estoy disponible para entrevistas y propuestas técnicas.</p>
+        <section id="projects" class="section container" aria-labelledby="projects-title">
+            <div class="section-header">
+                <h2 id="projects-title">Proyectos destacados</h2>
+            </div>
 
-    <div class="contact-grid-layout">
-        <a href="mailto:martincodesenicen@gmail.com" class="contact-card">
-            <div class="contact-icon"><i data-lucide="mail"></i></div>
-            <div class="contact-info">
-                <span class="contact-label">Email</span>
-                <span class="contact-value">martincodesenicen@gmail.com</span>
-            </div>
-        </a>
+            <div class="projects-list">
+                <article class="project-item">
+                    <div class="project-media">
+                        <div class="slider media-frame" data-media-state="loading" role="region" aria-roledescription="carrusel" aria-label="Capturas de DocConverter">
+                            <button type="button" class="slider-btn prev" aria-label="Captura anterior">
+                                <i data-lucide="chevron-left" aria-hidden="true"></i>
+                            </button>
+                            <div class="slides">
+                                <img src="assets/project2.jpg" loading="lazy" alt="Portada de DocConverter">
+                                <img src="assets/project2-1.jpg" loading="lazy" alt="Vista de interfaz de DocConverter">
+                                <img src="assets/project2-2.jpg" loading="lazy" alt="Flujo de conversión en DocConverter">
+                            </div>
+                            <button type="button" class="slider-btn next" aria-label="Siguiente captura">
+                                <i data-lucide="chevron-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
 
-        <!-- Tarjeta de GitHub Corregida -->
-        <a href="https://github.com/martincodesenicen" target="_blank" rel="noopener noreferrer" class="contact-card">
-            <div class="contact-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-            </div>
-            <div class="contact-info">
-                <span class="contact-label">GitHub</span>
-                <span class="contact-value">github.com/martincodesenicen</span>
-            </div>
-        </a>
-        
-        <!-- Tarjeta de LinkedIn Corregida -->
-        <a href="https://www.linkedin.com/in/martin-senicen" target="_blank" rel="noopener noreferrer" class="contact-card">
-            <div class="contact-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-            </div>
-            <div class="contact-info">
-                <span class="contact-label">LinkedIn</span>
-                <span class="contact-value">linkedin.com/in/martin-senicen</span>
-            </div>
-        </a>
+                    <div class="project-content">
+                        <h3>DocConverter</h3>
+                        <div class="project-description">
+                            <p>
+                                Aplicación Full Stack para la conversión y procesamiento de documentos. Implementa autenticación JWT y procesamiento asíncrono mediante Background Services nativos para optimizar tiempos de respuesta.
+                            </p>
+                            <p>
+                                Arquitectura desacoplada con la API desplegada en Render (PostgreSQL en Neon) y el cliente en Netlify.
+                            </p>
+                        </div>
 
-        <div class="contact-card location-card">
-            <div class="contact-icon"><i data-lucide="map-pin"></i></div>
-            <div class="contact-info">
-                <span class="contact-label">Ubicación</span>
-                <span class="contact-value">Posadas, Misiones, Argentina</span>
+                        <ul class="tag-list" role="list">
+                            <li>C#</li>
+                            <li>.NET 10</li>
+                            <li>Angular 21</li>
+                            <li>PostgreSQL</li>
+                            <li>Docker</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <a class="project-link" href="https://github.com/martincodesenicen/DocConverter" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="github" aria-hidden="true"></i>
+                                <span>Repositorio</span>
+                            </a>
+                            <a class="project-link" href="https://docconverter-mcs.netlify.app/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="globe" aria-hidden="true"></i>
+                                <span>Demo</span>
+                            </a>
+                            <a class="project-link" href="https://docconverter-ke8q.onrender.com/swagger/index.html" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="file-code" aria-hidden="true"></i>
+                                <span>Swagger API</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-item">
+                    <div class="project-media">
+                        <div class="slider media-frame" data-media-state="loading" role="region" aria-roledescription="carrusel" aria-label="Capturas de Hotel Reservation API">
+                            <button type="button" class="slider-btn prev" aria-label="Captura anterior">
+                                <i data-lucide="chevron-left" aria-hidden="true"></i>
+                            </button>
+                            <div class="slides">
+                                <img src="assets/project1.jpg" loading="lazy" alt="Portada de Hotel Reservation API">
+                                <img src="assets/project1-1.jpg" loading="lazy" alt="Documentación y endpoints de Hotel Reservation API">
+                            </div>
+                            <button type="button" class="slider-btn next" aria-label="Siguiente captura">
+                                <i data-lucide="chevron-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Hotel Reservation API</h3>
+                        <div class="project-description">
+                            <p>
+                                API REST empresarial diseñada bajo los principios de Clean Architecture para la administración integral de plazas hoteleras, gestión de inventario de habitaciones y flujos de reserva.
+                            </p>
+                            <p>
+                                Incorpora seguridad basada en roles (RBAC) vía JWT, validación de colisiones de fechas y abstracción de datos con Entity Framework Core.
+                            </p>
+                        </div>
+
+                        <ul class="tag-list" role="list">
+                            <li>C#</li>
+                            <li>.NET 10</li>
+                            <li>EF Core</li>
+                            <li>Clean Architecture</li>
+                            <li>JWT</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <a class="project-link" href="https://github.com/martincodesenicen/HotelReservation" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="github" aria-hidden="true"></i>
+                                <span>Repositorio</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section container" aria-labelledby="contact-title">
+            <div class="section-header">
+                <h2 id="contact-title">Hablemos</h2>
+                <p class="section-note">Disponible para entrevistas y propuestas técnicas.</p>
+            </div>
+
+            <div class="contact-list">
+                <a href="mailto:martincodesenicen@gmail.com" class="contact-row">
+                    <span class="contact-icon" aria-hidden="true"><i data-lucide="mail" aria-hidden="true"></i></span>
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">martincodesenicen@gmail.com</span>
+                </a>
+
+                <a href="https://github.com/martincodesenicen" target="_blank" rel="noopener noreferrer" class="contact-row">
+                    <span class="contact-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                    </span>
+                    <span class="contact-label">GitHub</span>
+                    <span class="contact-value">github.com/martincodesenicen</span>
+                </a>
+
+                <a href="https://www.linkedin.com/in/martin-senicen" target="_blank" rel="noopener noreferrer" class="contact-row">
+                    <span class="contact-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    </span>
+                    <span class="contact-label">LinkedIn</span>
+                    <span class="contact-value">linkedin.com/in/martin-senicen</span>
+                </a>
+
+                <div class="contact-row is-static">
+                    <span class="contact-icon" aria-hidden="true"><i data-lucide="map-pin" aria-hidden="true"></i></span>
+                    <span class="contact-label">Ubicación</span>
+                    <span class="contact-value">Posadas, Misiones, Argentina</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-copy">© 2026 Martín Senicen</p>
+            <div class="footer-meta">
+                <span>HTML, CSS y JavaScript</span>
+                <span>Posadas, Misiones, Argentina</span>
             </div>
         </div>
-    </div>
-</section>
+    </footer>
 
-<footer>
-    <p>© 2026 · Martín Senicen</p>
-    <p class="footer-sub">Desarrollado con HTML, CSS y JavaScript · Posadas, Misiones, Argentina</p>
-</footer>
+    <div class="status-region" aria-live="polite" aria-atomic="true"></div>
 
-<script data-goatcounter="https://martincodesenicen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script src="script.js"></script>
+    <script data-goatcounter="https://martincodesenicen.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
